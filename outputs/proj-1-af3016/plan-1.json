@@ -1,0 +1,21 @@
+{
+  "plan_name": "test1 项目分析和统计计划",
+  "tasks": [
+    {
+      "task_code": "task-1",
+      "task_name": "分析 Python 文件",
+      "description": "扫描并识别项目中的 Python 文件，生成文件列表",
+      "assignee": "myclaude",
+      "depends_on": [],
+      "expected_output": "Python 文件列表，包含文件路径和基本信息"
+    },
+    {
+      "task_code": "task-2",
+      "task_name": "生成统计报告",
+      "description": "基于任务1的文件列表，统计文件数量和总代码行数",
+      "assignee": "myclaude",
+      "depends_on": ["task-1"],
+      "expected_output": "统计报告，包含文件数量和总代码行数"
+    }
+  ]
+}
